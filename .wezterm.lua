@@ -3,7 +3,7 @@ local config = wezterm.config_builder()
 
 config.font_size = 18
 config.color_scheme = 'Ayu Dark (Gogh)'
-config.window_decorations = "RESIZE"
+config.window_decorations = "NONE"
 config.enable_tab_bar = false
 
 config.colors = {
@@ -30,6 +30,7 @@ config.colors = {
       '#7dcfff', -- [7] cyan
       '#a9b1d6', -- [8] white
     },
+    background = '#0F1115',
 }
 
 return config
