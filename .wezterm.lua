@@ -1,7 +1,7 @@
 local wezterm = require("wezterm")
 local config = wezterm.config_builder()
 
-config.font_size = 18
+config.font_size = 19
 config.color_scheme = 'Ayu Dark (Gogh)'
 config.window_decorations = "NONE"
 config.enable_tab_bar = false
